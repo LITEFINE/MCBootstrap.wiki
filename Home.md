@@ -1,6 +1,7 @@
 # MCBbootstrap Description
 
-This app was created to simplify repetitive work with servers, such as start or stop. For greater customization, you can use the extension system. Before using I highly recommend to view all Wiki pages.
+This app was created to simplify repetitive work with servers, such as start or stop. For greater customization, you can use the extension system.
+Before using I highly recommend to view all Wiki pages.
 
 # Work with the application
 
