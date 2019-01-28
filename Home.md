@@ -1,7 +1,7 @@
 ![](https://camo.githubusercontent.com/bc1ed74e7601f1acdba425656dd8c4f2255997bd/68747470733a2f2f692e6962622e636f2f48544c325737352f312e706e67)
 
 ## Description of core idea
-MCBootstrap was created to simplify repetitive work with servers and scripts, such as start or stop, autorestart, boot all from specific folder, etc. Everything is managed through the console, similar to the principle of working with the console of minecraft servers. I know that there are many scripts that perform similar functions, but MCBootstrap has a number of advantages: high performance, the presence of a clear and beautiful interface, versatility of settings and the ability to write your own add-ons on Java just like plugins for bukkit. Because of this, you can, for example, create a system that will maximize the use of all available resources. Simplify your life.
+MCBootstrap was created to simplify repetitive work with servers and scripts, such as start or stop, autorestart, boot all from specific folder, etc. Everything is managed through the console, similar to the principle of working with the console of minecraft servers. I know that there are many scripts that perform similar functions, but MCBootstrap has a number of **advantages**: high performance, the presence of a clear and beautiful interface, versatility of settings and the ability to write your own add-ons on Java just like plugins for bukkit. Because of this, you can, for example, create a system that will maximize the use of all available resources. Simplify your life.
 
 ***
 
