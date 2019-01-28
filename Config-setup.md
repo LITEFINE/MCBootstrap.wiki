@@ -1,1 +1,6 @@
-Soon...
+After first launch you will see [this config file](https://github.com/LITEFINE/MCBootstrap/blob/master/src/main/resources/config.yml), it has two main sections: `Settings` and `Booting Objects`. How to setup `Booting Objects` you can read on [About booting object types](https://github.com/LITEFINE/MCBootstrap/wiki/About-booting-object-types) wiki page. Here useful information about first section:
+* `bootAllObjectsOnStart` - means then you launch MCBootstrap, MCBootstrap will launch all booting objects from `Booting Objects` section
+* `enableDebug` - verbose information about errors, launch, commands executions, etc
+* `screenNamePattern` - all servers and applications must have screen terminal for work, so this pattern can help determine what processes are running via MCBootstrap, use it how you want
+* `eachObjectStartDelay` - delay in seconds between objects start, set to 0 to disable, it is used in order not to overload the machine at the start of a large number of servers or applications
+* `reverseStartOrderOnStop` - inverse priority of all booting objects on shutdown or `stop all` command, useful if, for example, you want to shutdown proxies and hubs before other servers, or Vice versa
