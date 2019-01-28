@@ -10,12 +10,12 @@ After all you need to install the app according to the instructions in section *
 When you first run the application creates a root folder `MCBootstrap` with all necessary files:
 * `config.yml` - main configuration file, [example with example with comments here][(https://github.com/LITEFINE/MCBootstrap/blob/master/src/main/resources/config.yml), full description on [Config setup](https://github.com/LITEFINE/MCBootstrap/wiki/Config-setup) wiki page
 * `logs` folder - each time you launch MCBootstrap, a new log file will be created here, any actions are recorded.
-* `extensions` folder - for developers, place for your .jar addons, described in detail in [Extensions development](https://github.com/LITEFINE/MCBootstrap/wiki/Extensions-development) wiki page
+* `extensions` folder - for developers, place for your .jar addons, described in detail on [Extensions development](https://github.com/LITEFINE/MCBootstrap/wiki/Extensions-development) wiki page
 
 ## Work with the application
 The main job with MCBootstrap is to work with the configuration file, so it's time to introduce you to the basic concept of work.
 
-[Config file](https://github.com/LITEFINE/MCBootstrap/blob/master/src/main/resources/config.yml) has section named `Booting Objects`, booting object this is what MCBootstrap works with. Each object has ability to be started or stoped, all its activity is observed and logged into files and and displayed in the console. `Booting object` has 4 different types described in detail in [About booting object types
+[Config file](https://github.com/LITEFINE/MCBootstrap/blob/master/src/main/resources/config.yml) has section named `Booting Objects`, booting object this is what MCBootstrap works with. Each object has ability to be started or stoped, all its activity is observed and logged into files and and displayed in the console. `Booting object` has 4 different types described in detail on [About booting object types
 ](https://github.com/LITEFINE/MCBootstrap/wiki/About-booting-object-types) wiki page. 
 
 **In short**, MCBootstrap can run just servers, all servers from any folder, create a certain number of servers in the desired folder, using a ready-made server from a specific folder, as well as run applications (scripts), also located in some specific folder. For each server, folder with servers, or applications, you can specify a specific command to start and stop what you need, using some advanced parameters. Such parameters, for example, can be the host or port for starting the server. For server folders and server clones, it is possible to set the first port from which the first server will be running, for the rest of the servers it will be incremented.
