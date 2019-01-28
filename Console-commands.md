@@ -8,4 +8,5 @@
 * `extensions` - information about active extensions
 * `shutdown` - full and safe shutdown with all objects stopping
 * `systemexit` - quick and safe shutdown
+
 There is no restart command because you can use `systemexit` each time you change something in the config, on each launch MCBootstrap determine all running objects at this moment
